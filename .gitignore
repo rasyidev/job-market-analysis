@@ -25,5 +25,4 @@ venv/
 ehthumbs.db
 Thumbs.db
 
-# Agent files
-.antigravity/
+
