@@ -36,3 +36,12 @@
 - Explicitly forbid markdown formatting.
 - Provide definitions for each skill category within the prompt to guide the LLM's classification logic.
 **Rationale:** significantly improves the quality and structural integrity of the extracted data.
+
+## 5. Skill Extraction Matching Strategy
+**Date:** 2026-02-22
+**Context:** Need a fast and reliable way to map skills from job descriptions to a standardized taxonomy Master Data.
+**Decision:**
+- Implement a Hybrid Matching Pipeline but focus initially on Level 1 (Regex & Keyword Match).
+- Use `re` with word boundaries `\b` to find explicit skill mentions based on predefined `aliases`.
+- Defer LLM-Based Extraction (Level 4) for future development to handle implicit or complex textual contexts.
+**Rationale:** Level 1 provides high speed and 100% accuracy for known explicit terms, which solves a large chunk of the extraction problem immediately without the computational overhead of LLMs.
