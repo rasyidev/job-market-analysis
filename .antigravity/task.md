@@ -12,4 +12,6 @@
 # Regex-Based Skill Extraction
 - [x] Create `taxonomy.py` with the standardized skill taxonomy JSON <!-- id: 8 -->
 - [x] Implement Regex-based Skill Extractor using word boundaries <!-- id: 9 -->
-- [ ] Write tests or modify analyzer to use the new exact match approach <!-- id: 10 -->
+- [x] Implement Hybrid Extractor (Regex + Rapidfuzz) for typo handling <!-- id: 10 -->
+- [x] Create 20 test cases for the Hybrid Extractor <!-- id: 11 -->
+- [x] Test the Hybrid Extractor output against the test cases <!-- id: 12 -->

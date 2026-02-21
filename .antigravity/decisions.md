@@ -39,9 +39,10 @@
 
 ## 5. Skill Extraction Matching Strategy
 **Date:** 2026-02-22
-**Context:** Need a fast and reliable way to map skills from job descriptions to a standardized taxonomy Master Data.
+**Context:** Need a fast and reliable way to map skills from job descriptions to a standardized taxonomy Master Data, while handling typos and slight variations.
 **Decision:**
-- Implement a Hybrid Matching Pipeline but focus initially on Level 1 (Regex & Keyword Match).
-- Use `re` with word boundaries `\b` to find explicit skill mentions based on predefined `aliases`.
+- Implement a Hybrid Matching Pipeline (Level 1 + Level 2).
+- **Pass 1:** Use `re` with word boundaries `\b` to find explicit skill mentions based on predefined `aliases`.
+- **Pass 2:** Use `rapidfuzz` to evaluate string similarity on remaining text tokens, matching anything above an 85% similarity threshold. Short acronyms (<= 2 chars) are excluded from fuzzy matching to prevent false positives.
 - Defer LLM-Based Extraction (Level 4) for future development to handle implicit or complex textual contexts.
-**Rationale:** Level 1 provides high speed and 100% accuracy for known explicit terms, which solves a large chunk of the extraction problem immediately without the computational overhead of LLMs.
+**Rationale:** The hybrid approach provides the perfect balance of speed and resilience against real-world dirty data (typos, formatting variations) without the latency of LLMs.
