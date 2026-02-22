@@ -10,7 +10,7 @@ SKILL_TAXONOMY = {
         { "standardized_name": "Java/Scala", "aliases": ["java", "scala", "jvm languages", "java ee"] },
         { "standardized_name": "C++/C#", "aliases": ["c++", "c plus plus", "cpp", "c#", ".net"] },
         { "standardized_name": "Git", "aliases": ["git", "github", "gitlab", "bitbucket", "version control", "versioning"] },
-        { "standardized_name": "API Development", "aliases": ["api", "rest api", "fastapi", "flask", "graphql", "web services", "backend development"] }
+        { "standardized_name": "API Development", "aliases": ["api", "rest api", "fastapi", "flask", "graphql", "backend development"] }
       ]
     },
     {
@@ -25,8 +25,8 @@ SKILL_TAXONOMY = {
     {
       "name": "AI & Machine Learning Core",
       "skills": [
-        { "standardized_name": "Machine Learning", "aliases": ["ml", "machine learning", "statistical learning", "predictive modeling"] },
-        { "standardized_name": "Deep Learning", "aliases": ["dl", "deep learning", "neural networks", "ann", "cnn", "rnn", "transformers"] },
+        { "standardized_name": "Machine Learning", "aliases": ["ml", "machine learning", "statistical learning", "predictive modeling", "predictive models"] },
+        { "standardized_name": "Deep Learning", "aliases": ["dl", "deep learning", "neural networks", "neural network", "ann", "cnn", "rnn", "transformers"] },
         { "standardized_name": "NLP", "aliases": ["nlp", "natural language processing", "text mining", "computational linguistics", "bert", "word2vec"] },
         { "standardized_name": "Computer Vision", "aliases": ["cv", "computer vision", "image processing", "object detection", "opencv", "yolo"] },
         { "standardized_name": "Reinforcement Learning", "aliases": ["rl", "reinforcement learning", "agent-based modeling", "deep q-learning"] },
@@ -40,14 +40,14 @@ SKILL_TAXONOMY = {
         { "standardized_name": "Scikit-Learn", "aliases": ["scikit-learn", "sklearn", "sci-kit learn"] },
         { "standardized_name": "TensorFlow/Keras", "aliases": ["tensorflow", "tf", "keras", "tensorflow 2.x"] },
         { "standardized_name": "PyTorch", "aliases": ["pytorch", "torch", "pytorch lightning"] },
-        { "standardized_name": "Pandas/NumPy", "aliases": ["pandas", "numpy", "data manipulation", "array processing", "python data stacks"] },
-        { "standardized_name": "Spark MLlib", "aliases": ["spark mllib", "pyspark ml", "distributed machine learning"] }
+        { "standardized_name": "Pandas/NumPy", "aliases": ["pandas", "numpy", "python data stacks"] },
+        { "standardized_name": "Spark MLlib", "aliases": ["spark mllib", "pyspark ml"] }
       ]
     },
     {
       "name": "Data Engineering & Big Data",
       "skills": [
-        { "standardized_name": "ETL/ELT", "aliases": ["etl", "elt", "data pipeline", "data integration", "data ingestion", "data wrangling"] },
+        { "standardized_name": "ETL/ELT", "aliases": ["etl", "elt", "data pipeline", "data pipelines", "data integration", "data ingestion", "data wrangling"] },
         { "standardized_name": "Apache Spark", "aliases": ["spark", "pyspark", "sparksql", "databricks", "apache spark"] },
         { "standardized_name": "Hadoop Ecosystem", "aliases": ["hadoop", "hdfs", "mapreduce", "hive", "pig", "yarn"] },
         { "standardized_name": "Data Warehousing", "aliases": ["dwh", "data warehousing", "snowflake", "redshift", "bigquery", "clickhouse"] },
@@ -70,14 +70,13 @@ SKILL_TAXONOMY = {
     {
       "name": "Generative AI & LLM",
       "skills": [
-        { "standardized_name": "LLM", "aliases": ["llm", "large language models", "gpt", "gpt-4", "llama", "claude", "mistral", "paired programming"] },
+        { "standardized_name": "LLM", "aliases": ["llm", "llms", "large language models", "large language model", "gpt", "gpt-4", "llama", "claude", "mistral", "paired programming"] },
         { "standardized_name": "Generative AI", "aliases": ["genai", "generative ai", "diffusion models", "gans"] },
         { "standardized_name": "Prompt Engineering", "aliases": ["prompt engineering", "prompt design", "in-context learning"] },
         { "standardized_name": "Vector Database", "aliases": ["vector db", "vector database", "pinecone", "weaviate", "milvus", "chromadb", "qdrant"] },
-        { "standardized_name": "RAG", "aliases": ["rag", "retrieval-augmented generation", "semantic search"] },
+        { "standardized_name": "RAG", "aliases": ["rag", "retrieval-augmented generation", "retrieval augmented generation", "semantic search"] },
         { "standardized_name": "LangChain", "aliases": ["langchain", "langgraph", "langserve", "llm frameworks", "agentic workflows"] },
         { "standardized_name": "LlamaIndex", "aliases": ["llamaindex", "gpt-index", "data framework"] }
-```
       ]
     },
     {
