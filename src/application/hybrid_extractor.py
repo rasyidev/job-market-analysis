@@ -28,7 +28,7 @@ class HybridSkillExtractor:
                 for alias in aliases:
                     escaped_alias = re.escape(alias.lower())
                     if "+" in alias or "#" in alias:
-                        escaped_aliases.append(r'(?:\b|\s|^)' + escaped_alias + r'(?:\b|\s|$)')
+                        escaped_aliases.append(r'(?<!\w)' + escaped_alias + r'(?!\w)')
                     else:
                         escaped_aliases.append(r'\b' + escaped_alias + r'\b')
                         
@@ -54,56 +54,96 @@ class HybridSkillExtractor:
         
         # PASS 1: Regex Exact Matching (Fast & Highly Accurate)
         for std_name, pattern in self.regex_patterns.items():
-            if pattern.search(text_lower):
-                found_skills.add(std_name)
-                # Optimization: we could remove matched text here to save Pass 2 time,
-                # but a simple implementation is to just let Pass 2 run on the whole text.
-
-        # PASS 2: Token-based Fuzzy Matching
-        # We split the text into words. We will test unigrams and bigrams.
+            for match in pattern.finditer(text_lower):
+                # We found a match, but we need to ensure it's not part of a job title
+                # e.g., "Machine Learning Engineer", "Computer Vision Specialist"
+                match_end = match.end()
+                
+                # Look at the next few words (up to 20 chars) after the match
+                following_text = text_lower[match_end:match_end+20]
+                
+                # Check for immediate job title words
+                title_words = ["engineer", "specialist", "expert", "analyst", "developer", "architect", "researcher", "manager", "lead", "director"]
+                is_job_title = False
+                
+                # Check if the next word is a title word
+                words_after = re.findall(r'\b\w+\b', following_text)
+                if words_after and words_after[0] in title_words:
+                    is_job_title = True
+                    
+                if not is_job_title:
+                    print(f"DEBUG PASS 1: matched {std_name} via regex")
+                    found_skills.add(std_name)
+                    break # Found the skill legitimately, no need to check other matches for this skill
         words = re.findall(r'\b\w+\b', text_lower)
         
         candidates = set(words) # Unigrams
-        
-        # Add Bigrams (e.g., "machine" + "learning" = "machine learning")
         for i in range(len(words) - 1):
             candidates.add(f"{words[i]} {words[i+1]}")
-            
-        # Add Trigrams (e.g., "natural" + "language" + "processing")
         for i in range(len(words) - 2):
             candidates.add(f"{words[i]} {words[i+1]} {words[i+2]}")
             
-        # Evaluate candidates against our fuzzy vocabulary
         for candidate in candidates:
-            # Skip short candidates that shouldn't be fuzzy matched
+            # Skip very short candidates
             if len(candidate) <= 3:
                 continue
                 
-            # Find the best match using rapidfuzz token_sort_ratio
-            best_match = process.extractOne(
-                candidate,
-                self.fuzzy_choices,
-                scorer=fuzz.ratio
-            )
-            
-            if best_match:
-                match_str, score, _ = best_match
-                # We need a strict threshold because short candidate words easily match long aliases
-                # if WRatio is used. fuzz.ratio is stricter.
-                # Threshold ~83 catches "Pyhton" -> "python"
-                if score >= 80.0:
-                    # Additional check: Don't allow massive length discrepancies
-                    if abs(len(candidate) - len(match_str)) <= 2:
-                        
-                        # PREVENT FALSE POSITIVES FOR GENERIC/SHORT TERMS
-                        # 1. 'web services' should not flexibly match 'amazon web services' 
-                        if match_str == "web services" and candidate != "web services":
+            # If candidate is a single word, use fuzz.ratio with 80% threshold
+            if " " not in candidate:
+                single_word_choices = [c for c in self.fuzzy_choices if " " not in c]
+                best_match = process.extractOne(candidate, single_word_choices, scorer=fuzz.ratio)
+                
+                if best_match:
+                    match_str, score, _ = best_match
+                    
+                    # Strict threshold for very short acronyms like API
+                    if match_str == "api":
+                        if candidate not in ["api", "apis"]:
                             continue
                             
-                        # 2. 'computer vision' vs 'natural languge processing' (often 'processing' or 'vision' gets confused)
-                        if match_str == "computer vision" and candidate not in ["computer vision", "computr vision"]:
-                            continue
-                            
+                    if score >= 80.0 and abs(len(candidate) - len(match_str)) <= 2:
+                        # Anti-false-positive dictionary
+                        if match_str in ["r", "c", "c++", "c#", "ml", "dl", "ai", "cv", "nlp", "llm"]: continue
+                        if candidate in ["data", "learning", "machine", "vision", "language", "processing", "engineer", "analyst", "science", "scientist", "developer", "cloud"]: continue
                         found_skills.add(self.fuzzy_vocabulary[match_str])
+            
+            # If candidate is a multi-word n-gram, use token_sort_ratio
+            else:
+                multi_word_choices = [c for c in self.fuzzy_choices if " " in c]
+                best_match = process.extractOne(candidate, multi_word_choices, scorer=fuzz.token_sort_ratio)
+                
+                if best_match:
+                    match_str, score, _ = best_match
+                    
+                    # We need a strict score (90+) and we CANNOT allow massive length differences.
+                    # e.g., "apps on amazon web services" (27 chars) matching "api development" (15 chars) is bad.
+                    if score >= 90.0 and abs(len(candidate) - len(match_str)) <= 6:
+                        
+                        # Prevent 'API Development' from matching random API phrases
+                        if match_str == "api development" and "api" not in candidate.split(): continue
+                        if match_str == "computer vision" and "vision" not in candidate.split(): continue
+                        if match_str == "machine learning" and "learning" not in candidate.split(): continue
+                        if match_str == "data visualization" and "visual" not in candidate and "viz" not in candidate: continue
+                        if match_str == "apache spark" and "spark" not in candidate.split(): continue
+                        
+                        # Prevent job titles from bleeding into skills
+                        # Find where this candidate appears in the original text
+                        idx = text_lower.find(candidate)
+                        if idx != -1:
+                            following_text = text_lower[idx + len(candidate):idx + len(candidate) + 20]
+                            words_after = re.findall(r'\b\w+\b', following_text)
+                            if words_after and words_after[0] in ["engineer", "specialist", "expert", "analyst", "developer", "architect", "researcher", "manager", "lead", "director"]:
+                                continue
+                        
+                        found_skills.add(self.fuzzy_vocabulary[match_str])
+
+        # Overlap Resolution
+        if "Spark MLlib" in found_skills and "Apache Spark" in found_skills:
+            # If "spark" only appears immediately followed by "mllib", remove "Apache Spark"
+            # unless other specific aliases are present
+            standalone_spark = len(re.findall(r'\bspark\b(?!\s+mllib)', text_lower)) > 0
+            has_other_spark = any(alias in text_lower for alias in ["apache spark", "pyspark", "sparksql", "databricks"])
+            if not standalone_spark and not has_other_spark:
+                found_skills.remove("Apache Spark")
 
         return sorted(list(found_skills))
