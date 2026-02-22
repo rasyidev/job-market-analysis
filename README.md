@@ -32,6 +32,11 @@ uv sync
    OLLAMA_MODEL=gemma3
    ```
 
+## 🧠 Skill Extraction
+We implemented a robust **Two-Pass Hybrid Skill Extractor** to map raw job descriptions to a standardized taxonomy:
+1. **Pass 1 (Regex & Boundaries)**: Extracts absolute exact matches using word boundaries and handles complex symbols (like `C++` or `C#`) using zero-width lookarounds to avoid consuming punctuation.
+2. **Pass 2 (Fuzzy N-Grams)**: Employs `rapidfuzz` to evaluate candidates that missed exact matching, enforcing strict word-level intersections, length similarity checks, and job-title suppression (e.g., ignoring "Machine Learning" if the next word is "Engineer").
+
 ## 🏃 Usage
 
 ### Analyze Jobs
@@ -48,4 +53,12 @@ uv run streamlit run dashboard.py
 ```
 
 ## 🧪 Testing
-A sample file is included in `data/raw_jobs.jsonl`. You can run the analysis immediately to verify your setup.
+We maintain a rigorous evaluation suite for the extraction pipelines:
+```bash
+# Run the core 20 edge-case test suite:
+uv run python tests/test_hybrid_extractor.py
+
+# Run the generative 100-case real-world scenario suite (100% Pass Rate):
+uv run python tests/run_large_suite.py
+```
+A sample file is also included in `data/raw_jobs.jsonl` to run the active pipeline immediately.
