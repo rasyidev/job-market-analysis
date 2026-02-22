@@ -38,3 +38,6 @@ Ran `test_analysis.py` with a sample job posting.
 - Changes committed to `main` branch.
 - Commit Hash: `0b644684`
 - Message: `feat: initial release of job market analysis tool`
+
+## Progress
+- Update any decisions, implementation plan, tasks, walktrough in the .antigravity folder to keep track of the progress.

@@ -15,3 +15,5 @@
 - [x] Implement Hybrid Extractor (Regex + Rapidfuzz) for typo handling <!-- id: 10 -->
 - [x] Create 20 test cases for the Hybrid Extractor <!-- id: 11 -->
 - [x] Test the Hybrid Extractor output against the test cases <!-- id: 12 -->
+- [ ] Create 100 additional test cases based on real job postings from the internet <!-- id: 13 -->
+- [ ] Ensure extractor maintains high accuracy over 120 total test cases <!-- id: 14 -->
