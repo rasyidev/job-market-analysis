@@ -1,4 +1,8 @@
 import json
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 from src.application.hybrid_extractor import HybridSkillExtractor
 import sys
 

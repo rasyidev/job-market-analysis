@@ -35,9 +35,14 @@ Ran `test_analysis.py` with a sample job posting.
 - You can now visualize the categorized skills (e.g., "Most popular frameworks", "Top cloud skills") in your dashboard.
 
 ## Source Control
-- Changes committed to `main` branch.
-- Commit Hash: `0b644684`
-- Message: `feat: initial release of job market analysis tool`
+## Domain-Driven Design (DDD) Refactoring
+To ensure the repository scales cleanly with future features, the project was restructured into a rigid Domain-Driven Architecture:
+- Over 600 lines of dead code (`test_analysis.py`, deprecated `extractor.py`) were purged.
+- The UI layer (`dashboard.py`) and CLI orchestrator (`main.py`) were migrated into their own `src/presentation/` tier.
+- Internal pathing was fortified using absolute `pathlib` resolutions relative to the repository root.
 
-## Progress
-- Update any decisions, implementation plan, tasks, walktrough in the .antigravity folder to keep track of the progress.
+## Out-Of-Vocabulary (OOV) Auto-Discovery
+A completely new layer of unsupervised learning was introduced:
+1. **Unconstrained Extraction**: The LLM prompt was engineered to explicitly scrape raw, un-standardized technical tools (e.g. "Qdrant", "DSPy") from the original text into an `extracted_technical_terms` vector.
+2. **Taxonomy Diffing**: A Set-Difference operation isolates words that do not exist within our 50+ master `SKILL_TAXONOMY` aliases.
+3. **Sunburst Visualization**: The Streamlit dashboard was augmented with `plotly.express` to feature an interactive Sunburst chart of hierarchical Taxonomic skills, coupled with an actionable Data Table identifying highly-frequent but unmapped OOV terms.

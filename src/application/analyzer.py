@@ -37,7 +37,8 @@ class JobAnalyzer:
             }},
             "soft_skills": [],
             "experience_requirements": [],
-            "education": []
+            "education": [],
+            "extracted_technical_terms": []
         }}
 
         # Field Guidelines:
@@ -45,6 +46,7 @@ class JobAnalyzer:
         - 'ai_concepts': Include terms like LLM, RAG, Fine-tuning, NLP, Computer Vision, etc.
         - 'experience_requirements': Extract ONLY the core requirement (e.g., "5+ years in Backend", "Lead experience").
         - 'education': Extract degree and major (e.g., "Bachelor's Computer Science").
+        - 'extracted_technical_terms': Extract all specific technical skills, tools, frameworks, and methodologies mentioned in the text exactly as written. This will be used to discover new out-of-vocabulary skills.
 
         # Input Data:
         Job Title: {posting.title}

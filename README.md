@@ -42,14 +42,14 @@ We implemented a robust **Two-Pass Hybrid Skill Extractor** to map raw job descr
 ### Analyze Jobs
 Process the raw job descriptions in `data/raw_jobs.jsonl`:
 ```bash
-uv run main.py
+uv run python -m src.presentation.cli
 # Output will be saved to data/analyzed_jobs.jsonl
 ```
 
 ### Dashboard
 Launch the visualization tool:
 ```bash
-uv run streamlit run dashboard.py
+uv run streamlit run src/presentation/dashboard.py
 ```
 
 ## 🧪 Testing
