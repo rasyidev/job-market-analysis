@@ -1,0 +1,1113 @@
+[
+    {
+        "title": "Data Scientist",
+        "company": "TechCorp",
+        "description": "Looking for a Data Scientist with 3+ years of experience in Python, R, and SQL. You should be familiar with machine learning algorithms, Scikit-Learn, and visualizing data in Tableau.",
+        "expected_skills": [
+            "Python",
+            "R Language",
+            "SQL",
+            "Machine Learning",
+            "Scikit-Learn",
+            "Tableau"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "AI Solutions",
+        "description": "We need an ML Engineer experienced in deep learning. Proficiency in TensorFlow or PyTorch is required. Experience with CI/CD pipelines and Docker is a big plus.",
+        "expected_skills": [
+            "Deep Learning",
+            "TensorFlow/Keras",
+            "PyTorch",
+            "CI/CD",
+            "Docker"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataWorks",
+        "description": "Build robust ETL pipelines using Apache Spark and Python. Strong knowledge of data warehousing solutions like Snowflake and NoSQL databases like MongoDB.",
+        "expected_skills": [
+            "ETL/ELT",
+            "Apache Spark",
+            "Python",
+            "Data Warehousing",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "AI Researcher",
+        "company": "Future Labs",
+        "description": "Research role focusing on generative AI and LLMs. Strong background in linear algebra, probability, and optimization. Experience with PyTorch and hugging face transformers.",
+        "expected_skills": [
+            "Generative AI",
+            "LLM",
+            "Linear Algebra",
+            "Probability",
+            "Optimization",
+            "PyTorch",
+            "Deep Learning"
+        ]
+    },
+    {
+        "title": "BI Developer",
+        "company": "Insight Inc",
+        "description": "Create amazing dashboards in Power BI and Tableau. Strong SQL skills and data modeling capabilities required. The role requires excellent storytelling presentation skills.",
+        "expected_skills": [
+            "Power BI",
+            "Tableau",
+            "SQL",
+            "Data Modeling",
+            "Storytelling"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "CloudNet",
+        "description": "Design secure systems on AWS. You need hands-on experience with infrastructure as code (Terraform), Kubernetes, and CI/CD best practices.",
+        "expected_skills": [
+            "Cloud Platform",
+            "Infrastructure as Code",
+            "Kubernetes",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "NLP Engineer",
+        "company": "TextAI",
+        "description": "Develop natural language processing solutions. Must have experience with LLMs, prompt engineering, RAG architectures, and LangChain or LlamaIndex.",
+        "expected_skills": [
+            "NLP",
+            "LLM",
+            "Prompt Engineering",
+            "RAG",
+            "LangChain",
+            "LlamaIndex"
+        ]
+    },
+    {
+        "title": "Computer Vision Engineer",
+        "company": "Sight AI",
+        "description": "Build advanced computer vision models for object detection using OpenCV and PyTorch. Solid understanding of matrix decomposition and CNNs.",
+        "expected_skills": [
+            "Computer Vision",
+            "PyTorch",
+            "Linear Algebra",
+            "Deep Learning"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Metrics Corp",
+        "description": "Bridge the gap between data engineering and analysis using dbt. Write clean t-sql, manage data integration, and deploy models using git version control.",
+        "expected_skills": [
+            "Data Modeling",
+            "SQL",
+            "ETL/ELT",
+            "Git"
+        ]
+    },
+    {
+        "title": "Lead Software Engineer",
+        "company": "DevShop",
+        "description": "Lead backend development building REST APIs. Must be proficient in Java, Scala, and Python. Experience managing deployments via Gitlab CI.",
+        "expected_skills": [
+            "API Development",
+            "Java/Scala",
+            "Python",
+            "CI/CD",
+            "Git"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Visionary Tech",
+        "description": "Are you a Machine Learning Engineer passionate about data? We need your skills in Generative AI and Numpy. You will design architectures utilizing Kafka and deploy them using Scala.",
+        "expected_skills": [
+            "Stream Processing",
+            "Java/Scala",
+            "Pandas/NumPy",
+            "Generative AI"
+        ]
+    },
+    {
+        "title": "Algorithm Engineer",
+        "company": "CloudNet",
+        "description": "Are you a Algorithm Engineer passionate about data? We need your skills in Keras and deep learning. You will design architectures utilizing C++ and deploy them using Generative AI.",
+        "expected_skills": [
+            "Deep Learning",
+            "TensorFlow/Keras",
+            "Generative AI",
+            "C++/C#"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "CloudNet",
+        "description": "Looking for an experienced Data Scientist. Requirements: AWS development, managing infrastructure with Computer vision, and building models using Keras. Familiarity with ETL is a plus.",
+        "expected_skills": [
+            "ETL/ELT",
+            "TensorFlow/Keras",
+            "Cloud Platform",
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Insight Inc",
+        "description": "Looking for an experienced Cloud Architect. Requirements: Terraform development, managing infrastructure with tensorflow, and building models using SQL. Familiarity with BigQuery is a plus.",
+        "expected_skills": [
+            "SQL",
+            "Infrastructure as Code",
+            "TensorFlow/Keras",
+            "Data Warehousing"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "AI Solutions",
+        "description": "Looking for an experienced Backend Developer. Requirements: AWS development, managing infrastructure with spark mllib, and building models using Apache Spark. Familiarity with Git is a plus.",
+        "expected_skills": [
+            "Apache Spark",
+            "Git",
+            "Spark MLlib",
+            "Cloud Platform"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "Visionary Tech",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: Pinecone development, managing infrastructure with data pipelines, and building models using Git. Familiarity with predictive modeling is a plus.",
+        "expected_skills": [
+            "Vector Database",
+            "Git",
+            "ETL/ELT",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Insight Inc",
+        "description": "Join TechFlow as a AI Researcher. The ideal candidate has deep expertise in Python, terraform, and PyTorch. You will be working heavily with Snowflake to solve complex problems.",
+        "expected_skills": [
+            "PyTorch",
+            "Infrastructure as Code",
+            "Data Warehousing",
+            "Python"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "NextGen Systems",
+        "description": "Looking for an experienced Data Engineer. Requirements: TensorFlow development, managing infrastructure with Deep Learning, and building models using C++. Familiarity with Kafka is a plus.",
+        "expected_skills": [
+            "Stream Processing",
+            "Deep Learning",
+            "TensorFlow/Keras",
+            "C++/C#"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Future Labs",
+        "description": "We are seeking a AI Researcher at NextGen Systems to build scalable systems. You need strong proficiency in Scikit-Learn and API development. Experience with Reinforcement learnings and RAG is highly desirable.",
+        "expected_skills": [
+            "API Development",
+            "RAG",
+            "Reinforcement Learning",
+            "Scikit-Learn"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "DataCorp",
+        "description": "DataWorks is hiring! As a Data Engineer, you will leverage Keras alongside kubernetes to optimize our workflows. Must have hands-on experience in Deep Learning and MongoDB.",
+        "expected_skills": [
+            "Deep Learning",
+            "TensorFlow/Keras",
+            "NoSQL",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "Insight Inc",
+        "description": "Looking for an experienced BI Analyst. Requirements: clustering development, managing infrastructure with rest api, and building models using MongoDB. Familiarity with Prompt Engineering is a plus.",
+        "expected_skills": [
+            "API Development",
+            "Prompt Engineering",
+            "Unsupervised Learning",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "AI Solutions",
+        "description": "We are seeking a Cloud Architect at DataWorks to build scalable systems. You need strong proficiency in Kubernetes and R. Experience with Numpy and Kafka is highly desirable.",
+        "expected_skills": [
+            "Stream Processing",
+            "R Language",
+            "Pandas/NumPy",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "Insight Inc",
+        "description": "Are you a Backend Developer passionate about data? We need your skills in LangChain and pytorch. You will design architectures utilizing MongoDB and deploy them using API development.",
+        "expected_skills": [
+            "API Development",
+            "PyTorch",
+            "LangChain",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "Insight Inc",
+        "description": "Looking for an experienced Cloud Architect. Requirements: NLP development, managing infrastructure with langchain, and building models using Scikit-Learn. Familiarity with C++ is a plus.",
+        "expected_skills": [
+            "LangChain",
+            "C++/C#",
+            "NLP",
+            "Scikit-Learn"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "DataCorp",
+        "description": "Are you a Analytics Engineer passionate about data? We need your skills in TensorFlow and Scala. You will design architectures utilizing Snowflake and deploy them using Generative AI.",
+        "expected_skills": [
+            "Java/Scala",
+            "TensorFlow/Keras",
+            "Data Warehousing",
+            "Generative AI"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataWorks",
+        "description": "Looking for an experienced Algorithm Engineer. Requirements: C# development, managing infrastructure with generative ai, and building models using Spark MLlib. Familiarity with Kafka is a plus.",
+        "expected_skills": [
+            "Stream Processing",
+            "C++/C#",
+            "Generative AI",
+            "Spark MLlib"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "DataWorks",
+        "description": "We are seeking a Data Visualization Expert at TechFlow to build scalable systems. You need strong proficiency in Scala and hadoop. Experience with Numpy and Kubernetes is highly desirable.",
+        "expected_skills": [
+            "Hadoop Ecosystem",
+            "Java/Scala",
+            "Pandas/NumPy",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "Future Labs",
+        "description": "Are you a Computer Vision Specialist passionate about data? We need your skills in Pandas and clustering. You will design architectures utilizing ETL and deploy them using Scala.",
+        "expected_skills": [
+            "ETL/ELT",
+            "Pandas/NumPy",
+            "Unsupervised Learning",
+            "Java/Scala"
+        ]
+    },
+    {
+        "title": "Backend Developer",
+        "company": "NextGen Systems",
+        "description": "Are you a BI Analyst passionate about data? We need your skills in LangChain and R. You will design architectures utilizing Reinforcement learning and deploy them using Hadoop.",
+        "expected_skills": [
+            "R Language",
+            "LangChain",
+            "Reinforcement Learning",
+            "Hadoop Ecosystem"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "NextGen Systems",
+        "description": "Looking for an experienced Data Scientist. Requirements: data pipelines development, managing infrastructure with git, and building models using TensorFlow. Familiarity with Deep Learning is a plus.",
+        "expected_skills": [
+            "Deep Learning",
+            "Git",
+            "TensorFlow/Keras",
+            "ETL/ELT"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "CloudNet",
+        "description": "We are seeking a Cloud Architect at DataCorp to build scalable systems. You need strong proficiency in Reinforcement learning and LlamaIndex. Experience with Apache Spark and Scala is highly desirable.",
+        "expected_skills": [
+            "LlamaIndex",
+            "Apache Spark",
+            "Java/Scala",
+            "Reinforcement Learning"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "AI Solutions",
+        "description": "Insight Inc is hiring! As a Data Visualization Expert, you will leverage clustering alongside apache spark to optimize our workflows. Must have hands-on experience in Git and Pandas.",
+        "expected_skills": [
+            "Pandas/NumPy",
+            "Apache Spark",
+            "Git",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "CloudNet",
+        "description": "Looking for an experienced NLP Engineer. Requirements: LlamaIndex development, managing infrastructure with api development, and building models using Spark MLlib. Familiarity with data pipelines is a plus.",
+        "expected_skills": [
+            "LlamaIndex",
+            "API Development",
+            "ETL/ELT",
+            "Spark MLlib"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "DataWorks",
+        "description": "We are seeking a Cloud Architect at Future Labs to build scalable systems. You need strong proficiency in SQL and kubernetes. Experience with Reinforcement learning and Pandas is highly desirable.",
+        "expected_skills": [
+            "SQL",
+            "Pandas/NumPy",
+            "Reinforcement Learning",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Algorithm Engineer",
+        "company": "Visionary Tech",
+        "description": "Looking for an experienced Data Scientist. Requirements: Java development, managing infrastructure with Keras, and building models using Reinforcement learning. Familiarity with Pinecone is a plus.",
+        "expected_skills": [
+            "Vector Database",
+            "Java/Scala",
+            "TensorFlow/Keras",
+            "Reinforcement Learning"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "CloudNet",
+        "description": "Looking for an experienced Analytics Engineer. Requirements: C++ development, managing infrastructure with Spark MLlib, and building models using Kafka. Familiarity with Pinecone is a plus.",
+        "expected_skills": [
+            "Stream Processing",
+            "Vector Database",
+            "C++/C#",
+            "Spark MLlib"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "NextGen Systems",
+        "description": "Join TechFlow as a Backend Developer. The ideal candidate has deep expertise in Machine Learning, llms, and MongoDB. You will be working heavily with API development to solve complex problems.",
+        "expected_skills": [
+            "API Development",
+            "LLM",
+            "NoSQL",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "NextGen Systems",
+        "description": "Join Metrics Corp as a Analytics Engineer. The ideal candidate has deep expertise in Apache Spark, Natural Language Processing, and LLMss. You will be working heavily with Java to solve complex problems.",
+        "expected_skills": [
+            "Apache Spark",
+            "Java/Scala",
+            "NLP",
+            "LLM"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "CloudNet",
+        "description": "We are seeking a Data Engineer at AI Solutions to build scalable systems. You need strong proficiency in NLP and hadoop. Experience with Terraform and Spark MLlib is highly desirable.",
+        "expected_skills": [
+            "Hadoop Ecosystem",
+            "Infrastructure as Code",
+            "NLP",
+            "Spark MLlib"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "TechFlow",
+        "description": "TechFlow is hiring! As a Cloud Architect, you will leverage LangChain alongside natural language processing to optimize our workflows. Must have hands-on experience in NoSQL and Keras.",
+        "expected_skills": [
+            "LangChain",
+            "TensorFlow/Keras",
+            "NLP",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "CloudNet",
+        "description": "Join Visionary Tech as a Cloud Architect. The ideal candidate has deep expertise in Kafka, llms, and Spark MLlib. You will be working heavily with Natural Language Processing to solve complex problems.",
+        "expected_skills": [
+            "Stream Processing",
+            "LLM",
+            "Spark MLlib",
+            "NLP"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "Future Labs",
+        "description": "Join DataWorks as a Analytics Engineer. The ideal candidate has deep expertise in Git, bigquery, and PyTorch. You will be working heavily with CI/CD to solve complex problems.",
+        "expected_skills": [
+            "PyTorch",
+            "Git",
+            "Data Warehousing",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "Metrics Corp",
+        "description": "Looking for an experienced Machine Learning Engineer. Requirements: MongoDB development, managing infrastructure with PyTorch, and building models using Pinecone. Familiarity with Scala is a plus.",
+        "expected_skills": [
+            "PyTorch",
+            "Vector Database",
+            "Java/Scala",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "Visionary Tech",
+        "description": "We are seeking a Analytics Engineer at Visionary Tech to build scalable systems. You need strong proficiency in Keras and r. Experience with Deep Learning and Pinecone is highly desirable.",
+        "expected_skills": [
+            "Vector Database",
+            "R Language",
+            "Deep Learning",
+            "TensorFlow/Keras"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Metrics Corp",
+        "description": "We are seeking a Machine Learning Engineer at Visionary Tech to build scalable systems. You need strong proficiency in Keras and supervised learning. Experience with LlamaIndex and SQL is highly desirable.",
+        "expected_skills": [
+            "LlamaIndex",
+            "TensorFlow/Keras",
+            "SQL",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "Backend Developer",
+        "company": "Future Labs",
+        "description": "Visionary Tech is hiring! As a Machine Learning Engineer, you will leverage AWS alongside Machine Learning to optimize our workflows. Must have hands-on experience in PyTorchs and SQL.",
+        "expected_skills": [
+            "SQL",
+            "PyTorch",
+            "Cloud Platform",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "Future Labs",
+        "description": "TechFlow is hiring! As a Machine Learning Engineer, you will leverage Hadoop alongside Reinforcement learning to optimize our workflows. Must have hands-on experience in API development and TensorFlow.",
+        "expected_skills": [
+            "API Development",
+            "Hadoop Ecosystem",
+            "Reinforcement Learning",
+            "TensorFlow/Keras"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "Future Labs",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: API development development, managing infrastructure with Apache Spark, and building models using LLMs. Familiarity with Computer vision is a plus.",
+        "expected_skills": [
+            "API Development",
+            "Apache Spark",
+            "LLM",
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Insight Inc",
+        "description": "We are seeking a Algorithm Engineer at DataWorks to build scalable systems. You need strong proficiency in Java and Kubernetes. Experience with TensorFlows and NLP is highly desirable.",
+        "expected_skills": [
+            "Java/Scala",
+            "TensorFlow/Keras",
+            "NLP",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Backend Developer",
+        "company": "Future Labs",
+        "description": "CloudNet is hiring! As a BI Analyst, you will leverage BigQuery alongside scikit-learn to optimize our workflows. Must have hands-on experience in Natural Language Processing and R.",
+        "expected_skills": [
+            "R Language",
+            "NLP",
+            "Data Warehousing",
+            "Scikit-Learn"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "CloudNet",
+        "description": "We are seeking a Data Engineer at NextGen Systems to build scalable systems. You need strong proficiency in PyTorch and RAG. Experience with Git and Deep Learning is highly desirable.",
+        "expected_skills": [
+            "PyTorch",
+            "RAG",
+            "Git",
+            "Deep Learning"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "DataCorp",
+        "description": "Join NextGen Systems as a NLP Engineer. The ideal candidate has deep expertise in Pandas, git, and AWS. You will be working heavily with NoSQL to solve complex problems.",
+        "expected_skills": [
+            "NoSQL",
+            "Pandas/NumPy",
+            "Cloud Platform",
+            "Git"
+        ]
+    },
+    {
+        "title": "AI Researcher",
+        "company": "TechFlow",
+        "description": "Are you a BI Analyst passionate about data? We need your skills in TensorFlow and prompt engineering. You will design architectures utilizing SQL and deploy them using Apache Spark.",
+        "expected_skills": [
+            "SQL",
+            "Prompt Engineering",
+            "TensorFlow/Keras",
+            "Apache Spark"
+        ]
+    },
+    {
+        "title": "AI Researcher",
+        "company": "Metrics Corp",
+        "description": "We are seeking a Machine Learning Engineer at TechFlow to build scalable systems. You need strong proficiency in Generative AI and C++. Experience with Reinforcement learning and Kafka is highly desirable.",
+        "expected_skills": [
+            "Stream Processing",
+            "Reinforcement Learning",
+            "C++/C#",
+            "Generative AI"
+        ]
+    },
+    {
+        "title": "Algorithm Engineer",
+        "company": "DataWorks",
+        "description": "We are seeking a Analytics Engineer at CloudNet to build scalable systems. You need strong proficiency in Numpy and Python. Experience with RAG and MongoDB is highly desirable.",
+        "expected_skills": [
+            "RAG",
+            "Pandas/NumPy",
+            "Python",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "Insight Inc",
+        "description": "CloudNet is hiring! As a Computer Vision Specialist, you will leverage Generative AI alongside machine learning to optimize our workflows. Must have hands-on experience in PyTorch and Scala.",
+        "expected_skills": [
+            "PyTorch",
+            "Java/Scala",
+            "Generative AI",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "DataWorks",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: Machine Learning development, managing infrastructure with generative ai, and building models using Pandas. Familiarity with NoSQL is a plus.",
+        "expected_skills": [
+            "NoSQL",
+            "Pandas/NumPy",
+            "Generative AI",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "Future Labs",
+        "description": "Insight Inc is hiring! As a Data Visualization Expert, you will leverage Numpy alongside data pipelines to optimize our workflows. Must have hands-on experience in Terraforms and Java.",
+        "expected_skills": [
+            "Infrastructure as Code",
+            "Java/Scala",
+            "Pandas/NumPy",
+            "ETL/ELT"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "NextGen Systems",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: CI/CD development, managing infrastructure with Keras, and building models using supervised learning. Familiarity with NoSQL is a plus.",
+        "expected_skills": [
+            "NoSQL",
+            "TensorFlow/Keras",
+            "Supervised Learning",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "Insight Inc",
+        "description": "Join NextGen Systems as a Backend Developer. The ideal candidate has deep expertise in AWS, Deep Learning, and Pandas. You will be working heavily with data pipelines to solve complex problems.",
+        "expected_skills": [
+            "Deep Learning",
+            "Pandas/NumPy",
+            "ETL/ELT",
+            "Cloud Platform"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "DataWorks",
+        "description": "Are you a Data Visualization Expert passionate about data? We need your skills in Pinecone and deep learning. You will design architectures utilizing Kafka and deploy them using Java.",
+        "expected_skills": [
+            "Stream Processing",
+            "Vector Database",
+            "Deep Learning",
+            "Java/Scala"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "DataCorp",
+        "description": "We are seeking a Machine Learning Engineer at DataCorp to build scalable systems. You need strong proficiency in Scikit-Learn and Snowflake. Experience with R and Deep Learning is highly desirable.",
+        "expected_skills": [
+            "R Language",
+            "Deep Learning",
+            "Data Warehousing",
+            "Scikit-Learn"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "NextGen Systems",
+        "description": "Looking for an experienced BI Analyst. Requirements: Kubernetes development, managing infrastructure with TensorFlow, and building models using data pipelines. Familiarity with Java is a plus.",
+        "expected_skills": [
+            "Java/Scala",
+            "TensorFlow/Keras",
+            "ETL/ELT",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "DataCorp",
+        "description": "Join Insight Inc as a Machine Learning Engineer. The ideal candidate has deep expertise in Python, NoSQL, and Generative AI. You will be working heavily with Pandas to solve complex problems.",
+        "expected_skills": [
+            "Pandas/NumPy",
+            "Python",
+            "Generative AI",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "NLP Engineer",
+        "company": "AI Solutions",
+        "description": "Are you a Analytics Engineer passionate about data? We need your skills in Snowflake and LangChain. You will design architectures utilizing clustering and deploy them using Git.",
+        "expected_skills": [
+            "LangChain",
+            "Git",
+            "Data Warehousing",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataCorp",
+        "description": "Are you a AI Researcher passionate about data? We need your skills in Apache Spark and rest api. You will design architectures utilizing Kerass and deploy them using supervised learning.",
+        "expected_skills": [
+            "API Development",
+            "Apache Spark",
+            "TensorFlow/Keras",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "Metrics Corp",
+        "description": "Looking for an experienced Backend Developer. Requirements: Generative AI development, managing infrastructure with supervised learning, and building models using TensorFlow. Familiarity with C# is a plus.",
+        "expected_skills": [
+            "TensorFlow/Keras",
+            "Generative AI",
+            "C++/C#",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "NextGen Systems",
+        "description": "CloudNet is hiring! As a Data Engineer, you will leverage Hadoop alongside Spark MLlib to optimize our workflows. Must have hands-on experience in predictive modeling and API development.",
+        "expected_skills": [
+            "API Development",
+            "Hadoop Ecosystem",
+            "Spark MLlib",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "Insight Inc",
+        "description": "Are you a Data Visualization Expert passionate about data? We need your skills in NoSQL and keras. You will design architectures utilizing Git and deploy them using Deep Learning.",
+        "expected_skills": [
+            "Deep Learning",
+            "TensorFlow/Keras",
+            "Git",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "DataCorp",
+        "description": "Join DataCorp as a Analytics Engineer. The ideal candidate has deep expertise in Git, data pipelines, and Reinforcement learnings. You will be working heavily with LangChain to solve complex problems.",
+        "expected_skills": [
+            "Reinforcement Learning",
+            "Git",
+            "ETL/ELT",
+            "LangChain"
+        ]
+    },
+    {
+        "title": "AI Researcher",
+        "company": "DataWorks",
+        "description": "Are you a Algorithm Engineer passionate about data? We need your skills in RAG and natural language processing. You will design architectures utilizing data pipelines and deploy them using Scala.",
+        "expected_skills": [
+            "RAG",
+            "Java/Scala",
+            "NLP",
+            "ETL/ELT"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "NextGen Systems",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: Terraform development, managing infrastructure with C#, and building models using Deep Learning. Familiarity with Apache Spark is a plus.",
+        "expected_skills": [
+            "Infrastructure as Code",
+            "Deep Learning",
+            "C++/C#",
+            "Apache Spark"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "NextGen Systems",
+        "description": "Are you a Machine Learning Engineer passionate about data? We need your skills in Reinforcement learning and docker. You will design architectures utilizing Git and deploy them using Kafka.",
+        "expected_skills": [
+            "Stream Processing",
+            "Docker",
+            "Reinforcement Learning",
+            "Git"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "CloudNet",
+        "description": "We are seeking a Analytics Engineer at Metrics Corp to build scalable systems. You need strong proficiency in RAG and keras. Experience with NLP and Python is highly desirable.",
+        "expected_skills": [
+            "RAG",
+            "TensorFlow/Keras",
+            "NLP",
+            "Python"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "Insight Inc",
+        "description": "DataWorks is hiring! As a Analytics Engineer, you will leverage LangChain alongside pandas to optimize our workflows. Must have hands-on experience in Natural Language Processing and ETL.",
+        "expected_skills": [
+            "LangChain",
+            "Pandas/NumPy",
+            "NLP",
+            "ETL/ELT"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataWorks",
+        "description": "DataWorks is hiring! As a Data Visualization Expert, you will leverage Snowflake alongside supervised learning to optimize our workflows. Must have hands-on experience in R and LlamaIndex.",
+        "expected_skills": [
+            "LlamaIndex",
+            "R Language",
+            "Data Warehousing",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "DataCorp",
+        "description": "Join DataWorks as a Data Visualization Expert. The ideal candidate has deep expertise in Snowflake, Prompt Engineering, and SQL. You will be working heavily with TensorFlow to solve complex problems.",
+        "expected_skills": [
+            "SQL",
+            "Prompt Engineering",
+            "TensorFlow/Keras",
+            "Data Warehousing"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Metrics Corp",
+        "description": "Looking for an experienced BI Analyst. Requirements: Scala development, managing infrastructure with predictive modeling, and building models using NoSQLs. Familiarity with Numpy is a plus.",
+        "expected_skills": [
+            "NoSQL",
+            "Java/Scala",
+            "Pandas/NumPy",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "TechFlow",
+        "description": "Join TechFlow as a Data Visualization Expert. The ideal candidate has deep expertise in Scikit-Learn, hadoop, and Docker. You will be working heavily with Machine Learning to solve complex problems.",
+        "expected_skills": [
+            "Hadoop Ecosystem",
+            "Docker",
+            "Scikit-Learn",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "Insight Inc",
+        "description": "AI Solutions is hiring! As a Backend Developer, you will leverage LlamaIndex alongside PyTorch to optimize our workflows. Must have hands-on experience in clustering and R.",
+        "expected_skills": [
+            "LlamaIndex",
+            "PyTorch",
+            "R Language",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "DataWorks",
+        "description": "Are you a AI Researcher passionate about data? We need your skills in Machine Learning and keras. You will design architectures utilizing Snowflake and deploy them using Pinecone.",
+        "expected_skills": [
+            "Vector Database",
+            "TensorFlow/Keras",
+            "Data Warehousing",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "AI Solutions",
+        "description": "Are you a Data Engineer passionate about data? We need your skills in clustering and keras. You will design architectures utilizing R and deploy them using CI/CD.",
+        "expected_skills": [
+            "R Language",
+            "TensorFlow/Keras",
+            "Unsupervised Learning",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "TechFlow",
+        "description": "Join Metrics Corp as a Machine Learning Engineer. The ideal candidate has deep expertise in Hadoop, Numpy, and Python. You will be working heavily with Deep Learning to solve complex problems.",
+        "expected_skills": [
+            "Hadoop Ecosystem",
+            "Deep Learning",
+            "Pandas/NumPy",
+            "Python"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataWorks",
+        "description": "AI Solutions is hiring! As a BI Analyst, you will leverage Generative AI alongside clustering to optimize our workflows. Must have hands-on experience in SQL and data pipelines.",
+        "expected_skills": [
+            "SQL",
+            "ETL/ELT",
+            "Generative AI",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "CloudNet",
+        "description": "Looking for an experienced Computer Vision Specialist. Requirements: Numpy development, managing infrastructure with REST API, and building models using Terraforms. Familiarity with Natural Language Processing is a plus.",
+        "expected_skills": [
+            "API Development",
+            "Infrastructure as Code",
+            "Pandas/NumPy",
+            "NLP"
+        ]
+    },
+    {
+        "title": "NLP Engineer",
+        "company": "DataCorp",
+        "description": "Future Labs is hiring! As a Machine Learning Engineer, you will leverage Kafka alongside Git to optimize our workflows. Must have hands-on experience in Prompt Engineering and Machine Learning.",
+        "expected_skills": [
+            "Stream Processing",
+            "Prompt Engineering",
+            "Git",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "Visionary Tech",
+        "description": "Join Metrics Corp as a Backend Developer. The ideal candidate has deep expertise in REST API, nosql, and LlamaIndex. You will be working heavily with supervised learning to solve complex problems.",
+        "expected_skills": [
+            "API Development",
+            "Supervised Learning",
+            "LlamaIndex",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "NextGen Systems",
+        "description": "NextGen Systems is hiring! As a Data Visualization Expert, you will leverage API development alongside PyTorch to optimize our workflows. Must have hands-on experience in CI/CD and data pipelines.",
+        "expected_skills": [
+            "API Development",
+            "PyTorch",
+            "ETL/ELT",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "Future Labs",
+        "description": "Are you a Computer Vision Specialist passionate about data? We need your skills in data pipelines and R. You will design architectures utilizing Keras and deploy them using CI/CD.",
+        "expected_skills": [
+            "R Language",
+            "TensorFlow/Keras",
+            "ETL/ELT",
+            "CI/CD"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "NextGen Systems",
+        "description": "We are seeking a AI Researcher at TechFlow to build scalable systems. You need strong proficiency in API development and nosql. Experience with Pinecone and Deep Learning is highly desirable.",
+        "expected_skills": [
+            "API Development",
+            "Vector Database",
+            "Deep Learning",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "Metrics Corp",
+        "description": "Looking for an experienced Backend Developer. Requirements: BigQuery development, managing infrastructure with Java, and building models using Machine Learning. Familiarity with Spark MLlib is a plus.",
+        "expected_skills": [
+            "Java/Scala",
+            "Spark MLlib",
+            "Data Warehousing",
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Backend Developer",
+        "company": "Visionary Tech",
+        "description": "Looking for an experienced Data Visualization Expert. Requirements: API development development, managing infrastructure with LlamaIndex, and building models using BigQuerys. Familiarity with Reinforcement learning is a plus.",
+        "expected_skills": [
+            "API Development",
+            "Reinforcement Learning",
+            "Data Warehousing",
+            "LlamaIndex"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "DataWorks",
+        "description": "Join AI Solutions as a Data Scientist. The ideal candidate has deep expertise in Pandas, rag, and Deep Learning. You will be working heavily with Python to solve complex problems.",
+        "expected_skills": [
+            "RAG",
+            "Pandas/NumPy",
+            "Python",
+            "Deep Learning"
+        ]
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Metrics Corp",
+        "description": "NextGen Systems is hiring! As a Computer Vision Specialist, you will leverage Numpy alongside etl to optimize our workflows. Must have hands-on experience in supervised learning and Terraform.",
+        "expected_skills": [
+            "Infrastructure as Code",
+            "Pandas/NumPy",
+            "ETL/ELT",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "Data Visualization Expert",
+        "company": "TechFlow",
+        "description": "Looking for an experienced Data Visualization Expert. Requirements: Pinecone development, managing infrastructure with nosql, and building models using Git. Familiarity with NLP is a plus.",
+        "expected_skills": [
+            "Vector Database",
+            "Git",
+            "NLP",
+            "NoSQL"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "DataCorp",
+        "description": "CloudNet is hiring! As a Analytics Engineer, you will leverage RAG alongside clustering to optimize our workflows. Must have hands-on experience in BigQuerys and Keras.",
+        "expected_skills": [
+            "RAG",
+            "TensorFlow/Keras",
+            "Data Warehousing",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "title": "BI Analyst",
+        "company": "DataWorks",
+        "description": "Are you a Cloud Architect passionate about data? We need your skills in Reinforcement learning and rest api. You will design architectures utilizing Kubernetes and deploy them using BigQuery.",
+        "expected_skills": [
+            "API Development",
+            "Reinforcement Learning",
+            "Data Warehousing",
+            "Kubernetes"
+        ]
+    },
+    {
+        "title": "Data Scientist",
+        "company": "DataWorks",
+        "description": "Looking for an experienced Cloud Architect. Requirements: Prompt Engineering development, managing infrastructure with Computer vision, and building models using API development. Familiarity with Pandas is a plus.",
+        "expected_skills": [
+            "API Development",
+            "Prompt Engineering",
+            "Pandas/NumPy",
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Computer Vision Specialist",
+        "company": "AI Solutions",
+        "description": "Looking for an experienced Backend Developer. Requirements: supervised learning development, managing infrastructure with Keras, and building models using NoSQL. Familiarity with Generative AI is a plus.",
+        "expected_skills": [
+            "NoSQL",
+            "TensorFlow/Keras",
+            "Generative AI",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "title": "AI Researcher",
+        "company": "Metrics Corp",
+        "description": "Are you a Data Engineer passionate about data? We need your skills in Machine Learning and data pipelines. You will design architectures utilizing Terraform and deploy them using TensorFlow.",
+        "expected_skills": [
+            "Infrastructure as Code",
+            "TensorFlow/Keras",
+            "ETL/ELT",
+            "Machine Learning"
+        ]
+    }
+]
